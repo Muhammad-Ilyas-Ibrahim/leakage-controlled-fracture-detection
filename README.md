@@ -31,7 +31,7 @@ The notebooks were run on Kaggle with these inputs:
 - [`results/03_Protocol_C/`](results/03_Protocol_C/): the leaky reference run quoted in the paper
 - [`results/01_Protocol_A/`](results/01_Protocol_A/) and [`results/05_segmentation/`](results/05_segmentation/): per-image predictions of the individual runs
 
-Trained weights are archived at `[Zenodo DOI]`.
+Trained detection weights of Protocols A and B: https://www.kaggle.com/datasets/milyas137/v15-od-and-v13-outputs
 
 ## Environment
 
