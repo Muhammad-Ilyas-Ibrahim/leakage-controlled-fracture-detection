@@ -20,7 +20,7 @@ FracAtlas (Abedeen et al., *Scientific Data* 2023, doi:10.1038/s41597-023-02432-
 The notebooks were run on Kaggle with these inputs:
 
 - FracAtlas with unreadable files removed: https://www.kaggle.com/datasets/milyas137/fracatlas-corrupted-removed
-- Balanced copy used by Protocol C: `[Kaggle dataset link]`
+- Balanced copy used by Protocol C (augmented before splitting, leaky by design): https://www.kaggle.com/datasets/milyas137/fracatlas-bone-fracture-detection-and-segmentation
 
 ## Results and weights
 
