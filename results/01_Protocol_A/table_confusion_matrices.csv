@@ -1,0 +1,4 @@
+model,TN,FP,FN,TP,accuracy,recall,precision,f1
+CBAM-ResNet50,455,42,29,78,0.8825,0.729,0.65,0.6872
+EfficientNet-B3,452,45,30,77,0.8758,0.7196,0.6311,0.6725
+Ensemble (threshold 0.55),465,32,30,77,0.8974,0.7196,0.7064,0.713

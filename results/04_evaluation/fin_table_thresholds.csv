@@ -1,0 +1,7 @@
+protocol,model,w_efficientnet,thr_youden,thr_spec,val_auc
+A,resnet50_cbam,,0.43,0.53,0.9096662186379928
+A,efficientnet_b3,,0.38,0.5,0.9147065412186379
+A,ensemble,0.5,0.55,0.5,0.9210162783751493
+BAL,resnet50_cbam,,0.45,0.5,0.9152479091995221
+BAL,efficientnet_b3,,0.5,0.52,0.9157519414575865
+BAL,ensemble,0.6,0.46,0.51,0.9234991039426523

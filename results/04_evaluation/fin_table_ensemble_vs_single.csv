@@ -1,0 +1,5 @@
+protocol,comparison,auc_ensemble,auc_single,delong_p,correct_only_single,correct_only_ensemble,mcnemar_p
+"Protocol A (imbalanced, v15_OD)",Ensemble vs CBAM-ResNet50,0.9123338159799921,0.9040034600124109,0.1378773310698874,10,36,0.00015641720852954677
+"Protocol A (imbalanced, v15_OD)",Ensemble vs EfficientNet-B3,0.9123338159799921,0.9060343368622953,0.1982511899941073,10,55,1.1753602809018608e-08
+"Balanced, clean split (v13)",Ensemble vs CBAM-ResNet50,0.905733466217868,0.8942439684838,0.10312576110762037,17,16,1.0
+"Balanced, clean split (v13)",Ensemble vs EfficientNet-B3,0.905733466217868,0.9027247597735948,0.5658841924675517,24,16,0.26818725105476915

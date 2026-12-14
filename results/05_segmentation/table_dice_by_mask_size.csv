@@ -1,0 +1,4 @@
+group,n,area_pct_range,median_area_pct,mean_dice,median_dice,below_0p5
+Small (subtle),36,1.16 - 11.67,5.869,0.6252,0.7296,8
+Medium,36,11.69 - 16.57,14.67,0.8385,0.8582,0
+Large,36,16.71 - 24.55,18.501,0.9019,0.9022,0

@@ -1,0 +1,9 @@
+model,test_set,n,fractured,auc
+"Protocol A (imbalanced, v15_OD)",originals only (604),604,107,0.9123338159799921
+"Protocol A (imbalanced, v15_OD)",originals + v13 fractured copies (v13 full partition),945,448,0.9155378700776086
+"Protocol A (imbalanced, v15_OD)",originals + augmented copies of both classes,1208,214,0.9108341638616747
+"Protocol A (imbalanced, v15_OD)","augmented copies only, both classes",604,107,0.9104533744523213
+"Balanced, clean split (v13)",originals only (604),604,107,0.905733466217868
+"Balanced, clean split (v13)",originals + v13 fractured copies (v13 full partition),945,448,0.9577285139407876
+"Balanced, clean split (v13)",originals + augmented copies of both classes,1208,214,0.887855168393539
+"Balanced, clean split (v13)","augmented copies only, both classes",604,107,0.9081404313732865
