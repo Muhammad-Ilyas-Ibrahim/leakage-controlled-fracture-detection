@@ -19,12 +19,18 @@ Run order: 01, 02, then 04 (it needs the weights of 01 and 02). 03 and 05 are in
 FracAtlas (Abedeen et al., *Scientific Data* 2023, doi:10.1038/s41597-023-02432-4). The images are not redistributed here.
 The notebooks were run on Kaggle with these inputs:
 
-- FracAtlas with unreadable files removed: `[Kaggle dataset link]`
+- FracAtlas with unreadable files removed: https://www.kaggle.com/datasets/milyas137/fracatlas-corrupted-removed
 - Balanced copy used by Protocol C: `[Kaggle dataset link]`
 
 ## Results and weights
 
-`results/` holds the split manifests (partition and SHA-256 hash of every file), per-image test predictions and the result tables behind the paper.
+[`results/`](results/) holds the files behind the numbers in the paper:
+
+- [`results/04_evaluation/`](results/04_evaluation/): all detection results, the split manifest (partition and SHA-256 hash of every image), the duplicate table and the shortcut test
+- [`results/02_Protocol_B/`](results/02_Protocol_B/): the balanced-set manifest with the augmented copies
+- [`results/03_Protocol_C/`](results/03_Protocol_C/): the leaky reference run quoted in the paper
+- [`results/01_Protocol_A/`](results/01_Protocol_A/) and [`results/05_segmentation/`](results/05_segmentation/): per-image predictions of the individual runs
+
 Trained weights are archived at `[Zenodo DOI]`.
 
 ## Environment
